@@ -1,0 +1,48 @@
+# Allergen NER on TASTEset: code for the article
+
+Code for the article "Allergen recognition in ingredient lists: a comparison of augmented transformer variants on TASTEset". The folder layout matches the working repository, so the scripts import each other without changes. Run them from this folder. Data files are not included: `data/` must hold `TASTEset.csv` from TASTEset-2.0 (github.com/taisti/TASTEset-2.0) and the Open Food Facts export.
+
+Environment of the reported runs (Google Colab, Tesla T4): Python 3.13.18, spaCy 3.8.18, spacy-transformers 2.0.3, transformers 5.24.1, torch 2.14.1+cu130. The analysis scripts need numpy.
+
+## Gazetteer and normaliser
+
+- `annotate_openfoodfacts.py`: the allergen gazetteer (`ALLERGEN_TERMS`, 14 Annex II categories) and the rule-based annotator that labels the Open Food Facts texts for stage A.
+- `annotate_tasteset.py`: the same annotator adapted to recipe lines.
+- `normalization/`: maps a fragment to its Annex II category (`normalize_allergen`). The safety score uses it to decide the scope of a fragment.
+
+## Data preparation
+
+1. `openfoodfacts_prepare.py`: splits the Open Food Facts export into parts for annotation.
+2. `tasteset_prepare.py`: turns `TASTEset.csv` into `data/TASTEset_for_annotation.jsonl`.
+3. `ner_training/prepare_data.py`: builds the stage A sets (`train.spacy`, `dev.spacy`) from the annotated Open Food Facts parts.
+
+## Reference annotation of TASTEset (`gold_annotation/`)
+
+- Pilot on 100 records: `generate_blind_sample_tasteset.py`, `build_blind_prompt_tasteset.py` and `build_blind_prompt_tasteset_phrase.py` (prompts with the guideline), `clean_blind_annotations_tasteset.py` and `resolve_phrase_annotations_tasteset.py` (answers to character offsets), `agreement_analysis_4way_tasteset.py` (Fleiss' and Cohen's κ, fragment F1), `adjudicate_gold_4way_tasteset.py`.
+- Full corpus: `build_annotation_series_tasteset.py` (10 prompt batches), `resolve_annotation_series_tasteset.py`, `adjudicate_llm_4way_series_tasteset.py` (union-find clustering, majority vote, gazetteer tie-break).
+- `split_tasteset.py`: 70/15/15 split by the MD5 hash of the record text. `validate_tasteset.py`: span checks and counts.
+- `adjudicate_gold.py`, `adjudicate_gold_4way.py` and `agreement_analysis.py` hold the shared functions that the TASTEset scripts import.
+- `annotation_guidelines*.md`: the written guideline and its addenda given to all annotators.
+
+## Training and evaluation (`ner_training/`)
+
+- `prepare_data_tasteset.py`: TASTEset `.spacy` sets with the labels ALLERGEN, DISCLAIMER, NEGATION.
+- `augment_tasteset.py`: lexical fragment substitution and line recombination.
+- `weighted_ner.py`: the weighted tagger (`weighted_ner` factory, BILUO tagger with per-label weighted cross-entropy).
+- `safety_eval.py`: the safety score with overlap matching, also exact matching and the annex2 scope.
+- `gazetteer_fallback.py`: the gazetteer lookup without training.
+- `base_config*.cfg`: stage A (`base_config_transformer.cfg`), steps B1 and B2, the CNN baseline (`base_config.cfg`).
+- Notebooks, run in this order:
+  1. `colab_tasteset_retrain_gold1020.ipynb`: stage A, B1, B2 and the CNN baseline with seed 0.
+  2. `colab_tasteset_seeds_controls.ipynb`: seeds 0 to 4, the three control variants and per-record predictions. It writes `eval_dump.py` and the weights-1.0 config itself.
+  3. `colab_tasteset_aug_split.ipynb`: runs with only substitution or only recombination copies.
+
+  The notebooks expect the code and data packed as `tasteset_retrain_gold1020.zip` in Google Drive (`MyDrive/tasteset_transformer/`).
+
+## Analysis (`analysis/`)
+
+- `seeds_analysis.py`: five-seed means with overlap and exact matching, paired bootstrap intervals (10,000 resamples of records and seeds) and the counts of reference fragments removed by the gazetteer filter, from the per-record predictions of notebook 2. Run `python3 analysis/seeds_analysis.py -h` for the arguments.
+- `t099_extra.py`: additional counts reported in the article; same arguments as `seeds_analysis.py`.
+- `aug_split_boot.py`: bootstrap intervals for the runs of notebook 3.
+
+Changes made for publication: absolute local paths in `tasteset_prepare.py`, `openfoodfacts_prepare.py` and `analysis/aug_split_boot.py` were replaced with relative ones. Nothing else was changed.
