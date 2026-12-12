@@ -1,6 +1,30 @@
 # Allergen NER on TASTEset: code for the article
 
-Code for the article "Allergen recognition in ingredient lists: a comparison of augmented transformer variants on TASTEset". The folder layout matches the working repository, so the scripts import each other without changes. Run them from this folder. Data files are not included: `data/` must hold `TASTEset.csv` from TASTEset-2.0 (github.com/taisti/TASTEset-2.0) and the Open Food Facts export.
+Code for the article "Allergen recognition in ingredient lists: a comparison of augmented transformer variants on TASTEset". The folder layout matches the working repository, so the scripts import each other without changes. Run them from this folder.
+
+## Data
+
+- `data/TASTEset.csv`: the 1000 recipes of TASTEset-2.0 (github.com/taisti/TASTEset-2.0), unchanged, MIT license, see `data/LICENSE-TASTEset`. Cite the TASTEset paper when you use it.
+- `data/TASTEset/TASTEset_for_annotation.jsonl`: the same records as annotation input (`tasteset_prepare.py`).
+- `data/TASTEset/TASTEset.golden.jsonl`: the reference annotation of the article (version of 20.10.2026), with character spans. The field `source` tells where the labels of a record come from: `human:H1`, `human:adjudicated(H2+H1)` and so on, or `llm_4way` for the one record without a human annotator. H1, H2 and H3 are the first, second and third student annotators of the article; their names were replaced with these codes. Nothing else in the file was changed.
+- `data/TASTEset/splits.json`: the training, validation and test sets.
+- `data/TASTEset/TASTEset.llm_annotated_agent{1,2,3,4}.jsonl` and `TASTEset.llm_4way_adjudicated.jsonl`: the four LLM annotations of the full corpus and their consensus. The raw answers are in `gold_annotation/tasteset_full_series/`.
+- `gold_annotation/blind_sample_texts_tasteset.json` and `blind_annotations_*_tasteset*.json`: the 100-record pilot (texts and the answers of annotators A to D).
+- `data/TASTEset/test_manual_categories.tsv`: manual categories of the test fragments that the gazetteer filter removed (input `--manual` of `seeds_analysis.py`).
+- `data/OpenFoodFacts_for_annotation/part_*.annotated.jsonl`: the stage A texts from Open Food Facts with the automatic gazetteer labels. Open Food Facts data are available under the Open Database License (ODbL).
+
+The raw exports of the student annotators and the scripts that read them (`process_doccano_tasteset.py`, `build_golden_tasteset.py` and the agreement scripts for the student pairs) are not published, so `TASTEset.golden.jsonl` is given as it is.
+
+## Results
+
+- `results/seeds_controls/seed{0..4}/pred/`: per-record reference and predicted fragments of every model on the validation and test sets (`<variant>_{dev,test}.jsonl`). `eval/` holds the output of `safety_eval.py`; `summary/` holds the aggregate tables and the library versions (`meta.json`).
+- `results/aug_split/`: aggregate tables of the runs with only one kind of augmented copies. Their per-record predictions are not included, so `analysis/aug_split_boot.py` cannot be rerun from this folder.
+
+To recompute the tables of the article without training:
+
+```bash
+python3 analysis/seeds_analysis.py . results/seeds_controls analysis.json --manual data/TASTEset/test_manual_categories.tsv
+```
 
 Environment of the reported runs (Google Colab, Tesla T4): Python 3.13.18, spaCy 3.8.18, spacy-transformers 2.0.3, transformers 5.24.1, torch 2.14.1+cu130. The analysis scripts need numpy.
 
