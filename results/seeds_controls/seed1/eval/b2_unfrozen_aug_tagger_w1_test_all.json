@@ -1,0 +1,174 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 129,
+        "fp": 42,
+        "fn": 28
+      },
+      "overlap": {
+        "tp": 153,
+        "fp": 18,
+        "fn": 4
+      },
+      "exact_P": 0.7543859649122807,
+      "exact_R": 0.821656050955414,
+      "exact_F1": 0.7865853658536586,
+      "overlap_P": 0.8947368421052632,
+      "overlap_R": 0.9745222929936306,
+      "overlap_F1": 0.9329268292682926,
+      "overlap_Fbeta": 0.97119140625
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 4
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 4
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    }
+  },
+  "safety_score": 0.9581218274111675,
+  "weighted_recall": 0.9708121827411168,
+  "allergen_category_recall": {
+    "milk": {
+      "gold": 96,
+      "detected": 92,
+      "recall": 0.9583333333333334
+    },
+    "eggs": {
+      "gold": 26,
+      "detected": 26,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 10,
+      "detected": 10,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 8,
+      "detected": 8,
+      "recall": 1.0
+    },
+    "crustaceans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "sesame": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "celery": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 1,
+    "total_gold_negations": 4
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "cheddar",
+      "category": "milk"
+    },
+    {
+      "text": "4 tablespoons grated low-fat parmesan cheese\n1⁄2 teaspoon salt\n1⁄2 teaspoon garlic powder\n1 lb potato, scrubbed, thin sliced\n2 -3 sprays cooking spray\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "2.5 ounces gin ( , or vodka)\n0.5 ounces dry vermouth ( )\n0.5 ounces olive brine ( )\n",
+      "missed_span": "brine",
+      "category": "milk"
+    },
+    {
+      "text": "9 eggs\n1/2 cup milk\n1 cup shredded cheddar cheese (you could sub other cheeses like mozzarella, fresh Parm, swiss, or pepper jack)\n1 cup chopped ham (or cooked breakfast sausage)\n1/4 teaspoon pepper\n2",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    }
+  ]
+}

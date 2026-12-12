@@ -1,0 +1,209 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 123,
+        "fp": 34,
+        "fn": 34
+      },
+      "overlap": {
+        "tp": 146,
+        "fp": 11,
+        "fn": 11
+      },
+      "exact_P": 0.7834394904458599,
+      "exact_R": 0.7834394904458599,
+      "exact_F1": 0.7834394904458599,
+      "overlap_P": 0.9299363057324841,
+      "overlap_R": 0.9299363057324841,
+      "overlap_F1": 0.9299363057324841,
+      "overlap_Fbeta": 0.9299363057324842
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 4
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 4
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    }
+  },
+  "safety_score": 0.9181472081218274,
+  "weighted_recall": 0.9263959390862944,
+  "allergen_category_recall": {
+    "milk": {
+      "gold": 96,
+      "detected": 85,
+      "recall": 0.8854166666666666
+    },
+    "soybeans": {
+      "gold": 8,
+      "detected": 8,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 10,
+      "detected": 10,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "crustaceans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "celery": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "sesame": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 26,
+      "detected": 26,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 1,
+    "total_gold_negations": 4
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 (14 ounce) can eagle brand sweetened condensed milk\n1 (16 ounce) can Hershey's syrup\n1⁄2 cup butter, not margarine\n",
+      "missed_span": "condensed milk",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "cheddar",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "asiago",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "pepperjack!",
+      "category": "milk"
+    },
+    {
+      "text": "4 tablespoons grated low-fat parmesan cheese\n1⁄2 teaspoon salt\n1⁄2 teaspoon garlic powder\n1 lb potato, scrubbed, thin sliced\n2 -3 sprays cooking spray\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "3 cups watermelon (diced into ¼\" cubes)\n1/2 seedless cucumber (diced)\n1/2 white onion (diced)\n1 lime (or lemon in a pinch!)\n1 cup crumbled feta (I like a lot, some people prefer just a touch)\n1/2 teas",
+      "missed_span": "feta",
+      "category": "milk"
+    },
+    {
+      "text": "3 tablespoons mustard, French's Spicy Brown\n8 slices Italian bread, thick\n8 slices ham, cooked\n8 slices swiss cheese\n2 butter, softened\n",
+      "missed_span": "butter",
+      "category": "milk"
+    },
+    {
+      "text": "1/2 cup unsalted butter\n8 ounces cream cheese (1 package - softened)\n2 cups powdered sugar\n1 tablespoon vanilla extract\n1 lime (optional)\n",
+      "missed_span": "butter",
+      "category": "milk"
+    },
+    {
+      "text": "2.5 ounces gin ( , or vodka)\n0.5 ounces dry vermouth ( )\n0.5 ounces olive brine ( )\n",
+      "missed_span": "brine",
+      "category": "milk"
+    },
+    {
+      "text": "9 eggs\n1/2 cup milk\n1 cup shredded cheddar cheese (you could sub other cheeses like mozzarella, fresh Parm, swiss, or pepper jack)\n1 cup chopped ham (or cooked breakfast sausage)\n1/4 teaspoon pepper\n2",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    },
+    {
+      "text": "1 (15 ounce) bag Oreo cookies, crushed, divided\n1⁄2 cup butter, melted\n1 (8 ounce) package cream cheese, softened\n1 cup confectioners' sugar\n1 (12 ounce) container Cool Whip, frozen topping thawed\n1 (",
+      "missed_span": "butter",
+      "category": "milk"
+    }
+  ]
+}

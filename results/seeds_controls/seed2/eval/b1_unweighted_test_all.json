@@ -1,0 +1,279 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 113,
+        "fp": 32,
+        "fn": 44
+      },
+      "overlap": {
+        "tp": 132,
+        "fp": 13,
+        "fn": 25
+      },
+      "exact_P": 0.7793103448275862,
+      "exact_R": 0.7197452229299363,
+      "exact_F1": 0.7483443708609271,
+      "overlap_P": 0.9103448275862069,
+      "overlap_R": 0.8407643312101911,
+      "overlap_F1": 0.8741721854304636,
+      "overlap_Fbeta": 0.8432432432432432
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    }
+  },
+  "safety_score": 0.8286802030456852,
+  "weighted_recall": 0.8375634517766497,
+  "allergen_category_recall": {
+    "milk": {
+      "gold": 96,
+      "detected": 72,
+      "recall": 0.75
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 5,
+      "recall": 0.8333333333333334
+    },
+    "soybeans": {
+      "gold": 8,
+      "detected": 8,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 26,
+      "detected": 26,
+      "recall": 1.0
+    },
+    "crustaceans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 10,
+      "detected": 10,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "sesame": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "celery": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 1,
+    "total_gold_negations": 4
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 (8 1/2 ounce) package corn muffin mix\n1 lb ground beef (sometimes I use cubed chicken or ground turkey)\n1 (1 1/4 ounce) package taco seasoning mix\n1⁄2 cup salsa\n1 -2 cup cheddar cheese\nsour cream\n",
+      "missed_span": "sour cream",
+      "category": "milk"
+    },
+    {
+      "text": "12 slices bacon\n1⁄2 lb pork sausage\n8 ounces cream cheese\n12 slices white bread\n",
+      "missed_span": "cream cheese",
+      "category": "milk"
+    },
+    {
+      "text": "egg\n2 slices bacon, optional\nchive, optional\nparmesan cheese, optional\n",
+      "missed_span": "parmesan cheese",
+      "category": "milk"
+    },
+    {
+      "text": "10 graham crackers (full sheet)\n1/2 cup butter (melted)\n3 tablespoons sugar\n6 ounces chocolate chips (semi-sweet)\n1/2 cup heavy whipping cream\n1 cup mini marshmallows\n",
+      "missed_span": "heavy whipping cream",
+      "category": "milk"
+    },
+    {
+      "text": "4 ears corn\n2 tablespoons olive oil\nsalt, to taste\npepper, to taste\n4 tablespoons butter\n1 tablespoon garlic, minced\n½ cup grated parmesan cheese\n",
+      "missed_span": "parmesan cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1⁄4 cup butter\n1 medium onion, chopped\n2 lbs fresh halibut fillets (or thawed frozen)\n1 1⁄2 cups sour cream\n1 1⁄2 cups mayonnaise\n1 cup cracker, crushed (I use Ritz)\n",
+      "missed_span": "halibut fillets",
+      "category": "fish"
+    },
+    {
+      "text": "1⁄4 cup butter\n1 medium onion, chopped\n2 lbs fresh halibut fillets (or thawed frozen)\n1 1⁄2 cups sour cream\n1 1⁄2 cups mayonnaise\n1 cup cracker, crushed (I use Ritz)\n",
+      "missed_span": "sour cream",
+      "category": "milk"
+    },
+    {
+      "text": "2 eggs\n1 -2 slice cheese\n2 slices toast (I use whole wheat)\n1 tablespoon butter\n1 tablespoon mayonnaise\nsalt\npepper\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 head garlic\nolive oil\n5 large sweet potatoes (Light yellow ones, not the orange yams)\n6 tablespoons butter\n1⁄2 cup whipping cream\nsalt and white pepper\n",
+      "missed_span": "whipping cream",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "shredded cheese",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "cheddar",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "asiago",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "pepperjack!",
+      "category": "milk"
+    },
+    {
+      "text": "1 pound boneless pork roast (sliced into stir-fry strips*)\n2 teaspoons olive oil\n1/2 cup mayonnaise (non-fat)\n4 submarine rolls (6-inch, split)\n2/3 cup pesto\n2 whole roasted red peppers (drained and h",
+      "missed_span": "mozzarella cheese",
+      "category": "milk"
+    },
+    {
+      "text": "15 ounces cake mix (baked Note 1)\n2 tablespoons cream cheese frosting (softened Note 2)\n12 ounces candy melts (Note 3)\nsprinkles (any of your favorites Note 4)\n",
+      "missed_span": "cream cheese frosting",
+      "category": "milk"
+    },
+    {
+      "text": "3 pounds potatoes (diced {no need to peel})\n4 tablespoons garlic powder\n1 onion (medium, chopped)\n38 ounces chicken stock\n8 ounces cream cheese (softened.)\n",
+      "missed_span": "cream cheese",
+      "category": "milk"
+    },
+    {
+      "text": "4 tablespoons grated low-fat parmesan cheese\n1⁄2 teaspoon salt\n1⁄2 teaspoon garlic powder\n1 lb potato, scrubbed, thin sliced\n2 -3 sprays cooking spray\n",
+      "missed_span": "parmesan",
+      "category": "milk"
+    },
+    {
+      "text": "4 tablespoons grated low-fat parmesan cheese\n1⁄2 teaspoon salt\n1⁄2 teaspoon garlic powder\n1 lb potato, scrubbed, thin sliced\n2 -3 sprays cooking spray\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "3 cups watermelon (diced into ¼\" cubes)\n1/2 seedless cucumber (diced)\n1/2 white onion (diced)\n1 lime (or lemon in a pinch!)\n1 cup crumbled feta (I like a lot, some people prefer just a touch)\n1/2 teas",
+      "missed_span": "feta",
+      "category": "milk"
+    },
+    {
+      "text": "3 slices bacon\n1 egg\n1 slice American cheese\n2 pieces bread\ngarlic salt\nmayonnaise\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "2.5 ounces gin ( , or vodka)\n0.5 ounces dry vermouth ( )\n0.5 ounces olive brine ( )\n",
+      "missed_span": "brine",
+      "category": "milk"
+    },
+    {
+      "text": "6 large eggs\n½ cup baby spinach, roughly chopped\n¼ cup crumbled feta cheese\n¼ cup diced tomato, about half a Roma tomato\n½ teaspoon salt\n¼ teaspoon ground black pepper\n",
+      "missed_span": "feta cheese",
+      "category": "milk"
+    },
+    {
+      "text": "9 eggs\n1/2 cup milk\n1 cup shredded cheddar cheese (you could sub other cheeses like mozzarella, fresh Parm, swiss, or pepper jack)\n1 cup chopped ham (or cooked breakfast sausage)\n1/4 teaspoon pepper\n2",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    },
+    {
+      "text": "1 (15 ounce) bag Oreo cookies, crushed, divided\n1⁄2 cup butter, melted\n1 (8 ounce) package cream cheese, softened\n1 cup confectioners' sugar\n1 (12 ounce) container Cool Whip, frozen topping thawed\n1 (",
+      "missed_span": "half-and-half cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 jar pasta sauce, your favorite flavor\nsoft tortilla\nmozzarella cheese, shredded\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    }
+  ]
+}

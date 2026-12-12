@@ -1,0 +1,1202 @@
+[
+  {
+    "idx": 400,
+    "entities": [
+      {
+        "phrase": "All Purpose Flour",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 401,
+    "entities": [
+      {
+        "phrase": "ice cream",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "heavy cream",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 402,
+    "entities": [
+      {
+        "phrase": "cake mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "nuts",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cream cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "egg",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 403,
+    "entities": []
+  },
+  {
+    "idx": 404,
+    "entities": []
+  },
+  {
+    "idx": 405,
+    "entities": []
+  },
+  {
+    "idx": 406,
+    "entities": []
+  },
+  {
+    "idx": 407,
+    "entities": []
+  },
+  {
+    "idx": 408,
+    "entities": [
+      {
+        "phrase": "yellow cake mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 409,
+    "entities": [
+      {
+        "phrase": "nut butter",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 410,
+    "entities": [
+      {
+        "phrase": "cream cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "pepper jack",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 411,
+    "entities": []
+  },
+  {
+    "idx": 412,
+    "entities": [
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 413,
+    "entities": [
+      {
+        "phrase": "egg whites",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "all-purpose flour",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 414,
+    "entities": [
+      {
+        "phrase": "French bread",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "parmesan cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 415,
+    "entities": [
+      {
+        "phrase": "pine nuts",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 416,
+    "entities": [
+      {
+        "phrase": "cake mix",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 417,
+    "entities": [
+      {
+        "phrase": "soy sauce",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 418,
+    "entities": [
+      {
+        "phrase": "white chocolate",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "white chocolate",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 419,
+    "entities": [
+      {
+        "phrase": "cream cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "vanilla wafers",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 420,
+    "entities": [
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Gruyère",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Parmesan",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 421,
+    "entities": []
+  },
+  {
+    "idx": 422,
+    "entities": [
+      {
+        "phrase": "whole milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "walnuts",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 423,
+    "entities": [
+      {
+        "phrase": "whole wheat flour",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "unbleached white flour",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "buttermilk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 424,
+    "entities": [
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 425,
+    "entities": [
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 426,
+    "entities": [
+      {
+        "phrase": "cake mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cream cheese frosting",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 427,
+    "entities": []
+  },
+  {
+    "idx": 428,
+    "entities": [
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "parmesan cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "sour cream",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "heavy cream",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 429,
+    "entities": []
+  },
+  {
+    "idx": 430,
+    "entities": [
+      {
+        "phrase": "salmon",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "pesto",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 431,
+    "entities": [
+      {
+        "phrase": "mac 'n' cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "monterey jack cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mozzarella cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 432,
+    "entities": [
+      {
+        "phrase": "cream of mushroom soup",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 433,
+    "entities": []
+  },
+  {
+    "idx": 434,
+    "entities": [
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 435,
+    "entities": [
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 436,
+    "entities": [
+      {
+        "phrase": "honey graham crackers",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 437,
+    "entities": [
+      {
+        "phrase": "cream cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 438,
+    "entities": [
+      {
+        "phrase": "rye bread",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mustard",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "fat-free thousand island salad dressing",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "swiss cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 439,
+    "entities": []
+  },
+  {
+    "idx": 440,
+    "entities": [
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 441,
+    "entities": [
+      {
+        "phrase": "egg whites",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "almond extract",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 442,
+    "entities": [
+      {
+        "phrase": "quail eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Parmesan cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 443,
+    "entities": [
+      {
+        "phrase": "almond butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "almond",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 444,
+    "entities": [
+      {
+        "phrase": "mac 'n' cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 445,
+    "entities": [
+      {
+        "phrase": "puff pastry",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "hot dogs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 446,
+    "entities": [
+      {
+        "phrase": "lobsters",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "celery",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mayonnaise",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "hot dog buns",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 447,
+    "entities": []
+  },
+  {
+    "idx": 448,
+    "entities": [
+      {
+        "phrase": "tamari",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "peanut butter",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 449,
+    "entities": []
+  },
+  {
+    "idx": 450,
+    "entities": []
+  },
+  {
+    "idx": 451,
+    "entities": [
+      {
+        "phrase": "rotini pasta",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "tuna",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 452,
+    "entities": []
+  },
+  {
+    "idx": 453,
+    "entities": [
+      {
+        "phrase": "self raising flour",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "skim milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "slivered almonds",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 454,
+    "entities": [
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mayonnaise",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "basil pesto",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 455,
+    "entities": [
+      {
+        "phrase": "dry oat",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "almond butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "almond",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 456,
+    "entities": [
+      {
+        "phrase": "cream of chicken soup",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cream of chicken soup",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Stove Top Chicken Stuffing Mix",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 457,
+    "entities": []
+  },
+  {
+    "idx": 458,
+    "entities": [
+      {
+        "phrase": "vanilla ice cream",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "whipped topping",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 459,
+    "entities": [
+      {
+        "phrase": "plain soy yogurt",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "plain yogurt",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "vanilla yogurt",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 460,
+    "entities": [
+      {
+        "phrase": "egg",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "self-rising flour",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 461,
+    "entities": [
+      {
+        "phrase": "chocolate hazelnut spread",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 462,
+    "entities": [
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "golden grahams",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk chocolate",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 463,
+    "entities": []
+  },
+  {
+    "idx": 464,
+    "entities": [
+      {
+        "phrase": "Parmesan",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "hamburger buns",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "parmesan cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 465,
+    "entities": [
+      {
+        "phrase": "Dijon mustard",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mayo",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 466,
+    "entities": [
+      {
+        "phrase": "canned tuna",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mayonnaise",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 467,
+    "entities": [
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "gluten-free",
+        "label": "NEGATION"
+      },
+      {
+        "phrase": "Gluten Free",
+        "label": "NEGATION"
+      },
+      {
+        "phrase": "feta cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mozzarella",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 468,
+    "entities": [
+      {
+        "phrase": "egg whites",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "almond flour",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 469,
+    "entities": [
+      {
+        "phrase": "cream cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "heavy cream",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "instant pudding mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "white chocolate",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheesecake",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 470,
+    "entities": []
+  },
+  {
+    "idx": 471,
+    "entities": [
+      {
+        "phrase": "vanilla frozen yogurt",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 472,
+    "entities": [
+      {
+        "phrase": "wheat germ",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Dijon mustard",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "soy sauce",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 473,
+    "entities": []
+  },
+  {
+    "idx": 474,
+    "entities": []
+  },
+  {
+    "idx": 475,
+    "entities": [
+      {
+        "phrase": "white bread",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "mayonnaise",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 476,
+    "entities": [
+      {
+        "phrase": "ground almonds",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "egg whites",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "almond",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 477,
+    "entities": [
+      {
+        "phrase": "whole milk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 478,
+    "entities": [
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "baking mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 479,
+    "entities": [
+      {
+        "phrase": "ramen",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "pecorino romano",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "parmigiano reggiano",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 480,
+    "entities": [
+      {
+        "phrase": "hot dogs",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 481,
+    "entities": []
+  },
+  {
+    "idx": 482,
+    "entities": [
+      {
+        "phrase": "Quaker Oats",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "egg",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "soy sauce",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Worcestershire sauce",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 483,
+    "entities": [
+      {
+        "phrase": "hot dogs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Jiffy cornbread mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cornbread mix",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cornbread mix",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 484,
+    "entities": [
+      {
+        "phrase": "plain greek yogurt",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 485,
+    "entities": []
+  },
+  {
+    "idx": 486,
+    "entities": []
+  },
+  {
+    "idx": 487,
+    "entities": []
+  },
+  {
+    "idx": 488,
+    "entities": []
+  },
+  {
+    "idx": 489,
+    "entities": []
+  },
+  {
+    "idx": 490,
+    "entities": [
+      {
+        "phrase": "white bread",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "butter",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "American cheese",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 491,
+    "entities": []
+  },
+  {
+    "idx": 492,
+    "entities": [
+      {
+        "phrase": "walnuts",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "vanilla yogurt",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 493,
+    "entities": []
+  },
+  {
+    "idx": 494,
+    "entities": [
+      {
+        "phrase": "soured cream",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "cheddar cheese",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 495,
+    "entities": [
+      {
+        "phrase": "cheddar",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 496,
+    "entities": [
+      {
+        "phrase": "whole wheat flour",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "eggs",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 497,
+    "entities": [
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "bisquick",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "milk",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 498,
+    "entities": [
+      {
+        "phrase": "egg whites",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "egg whites",
+        "label": "ALLERGEN"
+      }
+    ]
+  },
+  {
+    "idx": 499,
+    "entities": [
+      {
+        "phrase": "almonds",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "Almonds",
+        "label": "ALLERGEN"
+      },
+      {
+        "phrase": "pecans",
+        "label": "ALLERGEN"
+      }
+    ]
+  }
+]

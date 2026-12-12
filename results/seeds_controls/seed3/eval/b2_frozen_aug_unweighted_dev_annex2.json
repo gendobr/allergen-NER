@@ -1,0 +1,279 @@
+{
+  "scope": "annex2",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 159,
+        "fp": 29,
+        "fn": 42
+      },
+      "overlap": {
+        "tp": 175,
+        "fp": 13,
+        "fn": 26
+      },
+      "exact_P": 0.8457446808510638,
+      "exact_R": 0.7910447761194029,
+      "exact_F1": 0.8174807197943444,
+      "overlap_P": 0.9308510638297872,
+      "overlap_R": 0.8706467661691543,
+      "overlap_F1": 0.8997429305912596,
+      "overlap_Fbeta": 0.8728179551122195
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 2
+      },
+      "overlap": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1
+      },
+      "exact_P": 0.3333333333333333,
+      "exact_R": 0.3333333333333333,
+      "exact_F1": 0.3333333333333333,
+      "overlap_P": 0.6666666666666666,
+      "overlap_R": 0.6666666666666666,
+      "overlap_F1": 0.6666666666666666,
+      "overlap_Fbeta": 0.6666666666666666
+    }
+  },
+  "safety_score": 0.8632414991312981,
+  "weighted_recall": 0.8701911144204517,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 1,
+      "recall": 0.5
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 108,
+      "recall": 0.8120300751879699
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 12,
+      "recall": 1.0
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 9,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 0,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 box mac 'n' cheese\n¼ cup grated monterey jack cheese\n¼ cup grated mozzarella cheese\n¼ cup grated cheddar cheese\n¼ cup grated parmesan cheese\npepper, to taste\n",
+      "missed_span": "mac 'n' cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 box mac 'n' cheese\n¼ cup grated monterey jack cheese\n¼ cup grated mozzarella cheese\n¼ cup grated cheddar cheese\n¼ cup grated parmesan cheese\npepper, to taste\n",
+      "missed_span": "monterey jack cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 cup rotisserie chicken, shredded\n⅛ cup BBQ sauce, + 2 tablespoons\n1 whole wheat pita bread\n1 handful shredded mozzarella cheese\n1 handful red onion, sliced\nfresh cilantro, for garnish\n",
+      "missed_span": "mozzarella cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 pound turkey (ground lean)\n1/4 cup seasoned breadcrumbs\n1 egg\n2 cloves garlic (or 2 teaspoons of ready minced garlic)\n1/4 cup grated Parmesan\nsalt\npepper\n",
+      "missed_span": "Parmesan",
+      "category": "milk"
+    },
+    {
+      "text": "6 cups fresh basil leaves\n1 1/2 cups extra virgin olive oil\n1 cup chopped walnuts\n1 cup cheese (grano padano, or parmigiano reggiano cheese, grated)\n2 cloves garlic (roughly chopped)\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "6 cups fresh basil leaves\n1 1/2 cups extra virgin olive oil\n1 cup chopped walnuts\n1 cup cheese (grano padano, or parmigiano reggiano cheese, grated)\n2 cloves garlic (roughly chopped)\n",
+      "missed_span": "parmigiano reggiano cheese,",
+      "category": "milk"
+    },
+    {
+      "text": "1 pastry dough (flaky, disk, see related recipe at left, at cool room temperature)\n8 bacon slices (chopped)\n1 1/2 cups gruyère cheese (shredded)\n4 eggs\n1 3/4 cups milk (or half-and-half)\n1/4 teaspoon ",
+      "missed_span": "half-and-half",
+      "category": "milk"
+    },
+    {
+      "text": "1⁄4 cup light rum\n2 teaspoons fresh lime juice\n2 cups strawberries, diced\n2 cups vanilla ice cream\n",
+      "missed_span": "ice cream",
+      "category": "milk"
+    },
+    {
+      "text": "2 fluid ounces light rum\n1 fluid ounce dark rum\n1 fluid ounce orange liqueur\n1 fluid ounce sour mix\n1 fluid ounce cream of coconut\n2 dashes grenadine\ntop with pineapple juice\n",
+      "missed_span": "cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 cup frozen spinach (thawed and drained well.)\n1 jar artichoke hearts\n4 ounces whipped cream cheese\n1 1/2 cups cheese\n2 slices pepper jack\n",
+      "missed_span": "pepper jack",
+      "category": "milk"
+    },
+    {
+      "text": "1 box mac 'n' cheese\n1 cup broccoli, cooked\n½ cup grated cheddar cheese\npepper, to taste\n",
+      "missed_span": "mac 'n' cheese",
+      "category": "milk"
+    },
+    {
+      "text": "15 ounces pitted dark cherries in juice\n1 teaspoon cornstarch\n2 tablespoons brown sugar\n2 tablespoons kirsch (optional) or 2 tablespoons brandy (optional)\n2 cups non-fat vanilla frozen yogurt\n",
+      "missed_span": "non-fat vanilla frozen yogurt",
+      "category": "milk"
+    },
+    {
+      "text": "4 cucumbers\n¼ cup pesto\n20 pieces mini mozzarella ball\n2 tomatoes, sliced\n",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    },
+    {
+      "text": "1 (10 ounce) can tomatoes and green chilies\n1 (10 ounce) can cream of chicken soup\n8 ounces processed cheese, cubed or shredded\n8 chicken breasts, cooked, cubed\n7 ounces vermicelli, cooked, drained\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    },
+    {
+      "text": "1 large potato, per person\n1⁄4 cup chopped celery, per person (include leaves)\n1⁄4 cup chopped onion, per person\n1⁄4 - 1⁄2 1/4-1/2 cup half-and-half or 1/4-1/2 cup cream\nsalt and pepper, to taste\n",
+      "missed_span": "half-and-half",
+      "category": "milk"
+    },
+    {
+      "text": "1 (2 lb) bag ore-ida frozen tater tots\n2 (10 3/4 ounce) cans reduced-fat cream of chicken soup\n1 (8 ounce) low-fat sour cream\n1 (16 ounce) package low-fat cheddar cheese, shredded\n1 (8 ounce) package ",
+      "missed_span": "reduced-fat cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 (2 lb) bag ore-ida frozen tater tots\n2 (10 3/4 ounce) cans reduced-fat cream of chicken soup\n1 (8 ounce) low-fat sour cream\n1 (16 ounce) package low-fat cheddar cheese, shredded\n1 (8 ounce) package ",
+      "missed_span": "low-fat sour cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 (2 lb) bag ore-ida frozen tater tots\n2 (10 3/4 ounce) cans reduced-fat cream of chicken soup\n1 (8 ounce) low-fat sour cream\n1 (16 ounce) package low-fat cheddar cheese, shredded\n1 (8 ounce) package ",
+      "missed_span": "colby cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1⁄4 cup pure maple syrup, plus\n1 teaspoon pure maple syrup\n4 eggs, beaten\n1 (15 ounce) container ricotta cheese\n1⁄4 cup sugar\n1 teaspoon vanilla\nground nutmeg (optional) or cinnamon (optional)\n",
+      "missed_span": "ricotta cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 (8 ounce) package unsweetened baking chocolate\n1⁄4 cup unsalted butter\n1⁄2 cup whole milk\n1⁄2 cup heavy whipping cream\n2 cups granulated sugar\n1 teaspoon vanilla extract\n",
+      "missed_span": "heavy whipping cream",
+      "category": "milk"
+    },
+    {
+      "text": "4 -5 boneless skinless chicken breasts\n1 (15 1/2 ounce) can black beans, drained\n1 (15 ounce) can corn, drained\n1 (15 ounce) jar salsa\n4 ounces fat free cream cheese\n4 ounces nonfat sour cream\n",
+      "missed_span": "fat free cream cheese",
+      "category": "milk"
+    },
+    {
+      "text": "4 -5 boneless skinless chicken breasts\n1 (15 1/2 ounce) can black beans, drained\n1 (15 ounce) can corn, drained\n1 (15 ounce) jar salsa\n4 ounces fat free cream cheese\n4 ounces nonfat sour cream\n",
+      "missed_span": "nonfat sour cream",
+      "category": "milk"
+    },
+    {
+      "text": "6 boneless chicken breasts\n1 large onion, chopped\n1⁄4 lb shredded cheddar cheese\n1 (10 1/2 ounce) can undiluted cheddar cheese soup\n1 1⁄4 teaspoons chili powder\n1 (10 1/2 ounce) can undiluted cream of",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 box brownie mix, prepared according to package instructions\nvanilla ice cream\ncaramel sauce\n",
+      "missed_span": "ice cream",
+      "category": "milk"
+    }
+  ]
+}

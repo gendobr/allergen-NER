@@ -1,0 +1,159 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 170,
+        "fp": 60,
+        "fn": 31
+      },
+      "overlap": {
+        "tp": 199,
+        "fp": 31,
+        "fn": 2
+      },
+      "exact_P": 0.7391304347826086,
+      "exact_R": 0.845771144278607,
+      "exact_F1": 0.7888631090487238,
+      "overlap_P": 0.8652173913043478,
+      "overlap_R": 0.9900497512437811,
+      "overlap_F1": 0.9234338747099768,
+      "overlap_Fbeta": 0.9845861084681258
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 3
+      },
+      "overlap": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 2
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.3333333333333333,
+      "overlap_R": 0.3333333333333333,
+      "overlap_F1": 0.3333333333333333,
+      "overlap_Fbeta": 0.3333333333333333
+    }
+  },
+  "safety_score": 0.9722015388433854,
+  "weighted_recall": 0.9885827748821048,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 1,
+      "recall": 0.5
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 132,
+      "recall": 0.9924812030075187
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 12,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 9,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 2,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    }
+  ]
+}

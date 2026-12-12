@@ -1,0 +1,169 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 167,
+        "fp": 51,
+        "fn": 34
+      },
+      "overlap": {
+        "tp": 197,
+        "fp": 21,
+        "fn": 4
+      },
+      "exact_P": 0.7660550458715596,
+      "exact_R": 0.8308457711442786,
+      "exact_F1": 0.7971360381861575,
+      "overlap_P": 0.9036697247706422,
+      "overlap_R": 0.9800995024875622,
+      "overlap_F1": 0.9403341288782816,
+      "overlap_Fbeta": 0.9769216097654014
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 3
+      },
+      "overlap": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 2
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.5,
+      "overlap_R": 0.3333333333333333,
+      "overlap_F1": 0.4,
+      "overlap_Fbeta": 0.3376623376623376
+    }
+  },
+  "safety_score": 0.9677339290146438,
+  "weighted_recall": 0.9786547530404567,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 1,
+      "recall": 0.5
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 130,
+      "recall": 0.9774436090225563
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 9,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 12,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 2,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "2 fluid ounces light rum\n1 fluid ounce dark rum\n1 fluid ounce orange liqueur\n1 fluid ounce sour mix\n1 fluid ounce cream of coconut\n2 dashes grenadine\ntop with pineapple juice\n",
+      "missed_span": "cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    },
+    {
+      "text": "1 (2 lb) bag ore-ida frozen tater tots\n2 (10 3/4 ounce) cans reduced-fat cream of chicken soup\n1 (8 ounce) low-fat sour cream\n1 (16 ounce) package low-fat cheddar cheese, shredded\n1 (8 ounce) package ",
+      "missed_span": "reduced-fat cream",
+      "category": "milk"
+    }
+  ]
+}

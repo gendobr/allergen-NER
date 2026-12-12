@@ -1,0 +1,194 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 129,
+        "fp": 36,
+        "fn": 28
+      },
+      "overlap": {
+        "tp": 149,
+        "fp": 16,
+        "fn": 8
+      },
+      "exact_P": 0.7818181818181819,
+      "exact_R": 0.821656050955414,
+      "exact_F1": 0.8012422360248449,
+      "overlap_P": 0.9030303030303031,
+      "overlap_R": 0.9490445859872612,
+      "overlap_F1": 0.9254658385093169,
+      "overlap_Fbeta": 0.9471882640586798
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 4
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    }
+  },
+  "safety_score": 0.9346446700507615,
+  "weighted_recall": 0.9454314720812182,
+  "allergen_category_recall": {
+    "fish": {
+      "gold": 6,
+      "detected": 5,
+      "recall": 0.8333333333333334
+    },
+    "milk": {
+      "gold": 96,
+      "detected": 89,
+      "recall": 0.9270833333333334
+    },
+    "sesame": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 10,
+      "detected": 10,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 1,
+      "detected": 1,
+      "recall": 1.0
+    },
+    "celery": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "crustaceans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "cereals_gluten": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 8,
+      "detected": 8,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 26,
+      "detected": 26,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 1,
+    "total_gold_negations": 4
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1⁄4 cup butter\n1 medium onion, chopped\n2 lbs fresh halibut fillets (or thawed frozen)\n1 1⁄2 cups sour cream\n1 1⁄2 cups mayonnaise\n1 cup cracker, crushed (I use Ritz)\n",
+      "missed_span": "halibut fillets",
+      "category": "fish"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "cheddar",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "asiago",
+      "category": "milk"
+    },
+    {
+      "text": "4 whole wheat wraps\n2 cups turkey breast\n1/2 cup cranberry sauce\n2 cups shredded cheese (I used cheddar, asiago, and pepperjack!)\n1/4 cup fresh sage (chopped)\n",
+      "missed_span": "pepperjack!",
+      "category": "milk"
+    },
+    {
+      "text": "4 tablespoons grated low-fat parmesan cheese\n1⁄2 teaspoon salt\n1⁄2 teaspoon garlic powder\n1 lb potato, scrubbed, thin sliced\n2 -3 sprays cooking spray\n",
+      "missed_span": "cheese",
+      "category": "milk"
+    },
+    {
+      "text": "3 cups watermelon (diced into ¼\" cubes)\n1/2 seedless cucumber (diced)\n1/2 white onion (diced)\n1 lime (or lemon in a pinch!)\n1 cup crumbled feta (I like a lot, some people prefer just a touch)\n1/2 teas",
+      "missed_span": "feta",
+      "category": "milk"
+    },
+    {
+      "text": "2.5 ounces gin ( , or vodka)\n0.5 ounces dry vermouth ( )\n0.5 ounces olive brine ( )\n",
+      "missed_span": "brine",
+      "category": "milk"
+    },
+    {
+      "text": "9 eggs\n1/2 cup milk\n1 cup shredded cheddar cheese (you could sub other cheeses like mozzarella, fresh Parm, swiss, or pepper jack)\n1 cup chopped ham (or cooked breakfast sausage)\n1/4 teaspoon pepper\n2",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    }
+  ]
+}

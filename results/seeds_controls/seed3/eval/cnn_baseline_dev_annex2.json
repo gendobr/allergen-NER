@@ -1,0 +1,269 @@
+{
+  "scope": "annex2",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 157,
+        "fp": 28,
+        "fn": 44
+      },
+      "overlap": {
+        "tp": 177,
+        "fp": 8,
+        "fn": 24
+      },
+      "exact_P": 0.8486486486486486,
+      "exact_R": 0.7810945273631841,
+      "exact_F1": 0.8134715025906737,
+      "overlap_P": 0.9567567567567568,
+      "overlap_R": 0.8805970149253731,
+      "overlap_F1": 0.917098445595855,
+      "overlap_Fbeta": 0.8833013435700575
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    }
+  },
+  "safety_score": 0.8746587242491933,
+  "weighted_recall": 0.8786299329858526,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 0,
+      "recall": 0.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 3,
+      "recall": 0.75
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 7,
+      "recall": 0.7777777777777778
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 5,
+      "recall": 0.8333333333333334
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 116,
+      "recall": 0.8721804511278195
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 11,
+      "recall": 0.9166666666666666
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 1,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 (7 ounce) can solid white tuna packed in water, drained\n¼ cup creamy salad dressing (such as Miracle Whip™)\n1 tablespoon sweet pickle relish, or to taste\n",
+      "missed_span": "white tuna",
+      "category": "fish"
+    },
+    {
+      "text": "1 box mac 'n' cheese\n¼ cup grated monterey jack cheese\n¼ cup grated mozzarella cheese\n¼ cup grated cheddar cheese\n¼ cup grated parmesan cheese\npepper, to taste\n",
+      "missed_span": "mac 'n' cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 box mac 'n' cheese\n¼ cup grated monterey jack cheese\n¼ cup grated mozzarella cheese\n¼ cup grated cheddar cheese\n¼ cup grated parmesan cheese\npepper, to taste\n",
+      "missed_span": "monterey jack cheese",
+      "category": "milk"
+    },
+    {
+      "text": "1 pound turkey (ground lean)\n1/4 cup seasoned breadcrumbs\n1 egg\n2 cloves garlic (or 2 teaspoons of ready minced garlic)\n1/4 cup grated Parmesan\nsalt\npepper\n",
+      "missed_span": "Parmesan",
+      "category": "milk"
+    },
+    {
+      "text": "1 pastry dough (flaky, disk, see related recipe at left, at cool room temperature)\n8 bacon slices (chopped)\n1 1/2 cups gruyère cheese (shredded)\n4 eggs\n1 3/4 cups milk (or half-and-half)\n1/4 teaspoon ",
+      "missed_span": "half-and-half",
+      "category": "milk"
+    },
+    {
+      "text": "2 fluid ounces light rum\n1 fluid ounce dark rum\n1 fluid ounce orange liqueur\n1 fluid ounce sour mix\n1 fluid ounce cream of coconut\n2 dashes grenadine\ntop with pineapple juice\n",
+      "missed_span": "cream",
+      "category": "milk"
+    },
+    {
+      "text": "3⁄4 cup yellow cornmeal\n1⁄4 teaspoon salt\n1⁄2 cup fat free mozzarella cheese, shredded\n4 teaspoons butter, melted\n1⁄2 cup low-fat milk\n2⁄3 cup fresh corn kernels, fresh or frozen and thawed\npico de ga",
+      "missed_span": "milk",
+      "category": "milk"
+    },
+    {
+      "text": "1 cup frozen spinach (thawed and drained well.)\n1 jar artichoke hearts\n4 ounces whipped cream cheese\n1 1/2 cups cheese\n2 slices pepper jack\n",
+      "missed_span": "pepper jack",
+      "category": "milk"
+    },
+    {
+      "text": "1 box mac 'n' cheese\n1 cup broccoli, cooked\n½ cup grated cheddar cheese\npepper, to taste\n",
+      "missed_span": "mac 'n' cheese",
+      "category": "milk"
+    },
+    {
+      "text": "4 lobsters (cooked)\n2 stalks celery (chopped in small bite size pieces)\n4 lettuce leaves\n1 tablespoon mayonnaise\nsalt and pepper, to taste\n4 hot dog buns\n",
+      "missed_span": "lobsters",
+      "category": "crustaceans"
+    },
+    {
+      "text": "1 1⁄2 cups self raising flour\n1⁄2 cup custard powder\n1⁄2 cup caster sugar\n120 g low-fat butter, chopped (room temperature)\n1⁄4 cup skim milk\n1 teaspoon vanilla essence\n30 g slivered almonds\n",
+      "missed_span": "low-fat butter",
+      "category": "milk"
+    },
+    {
+      "text": "1/2 cup plain greek yogurt (113 g: $.87)\n1 teaspoon maple syrup (purple, 7 g: $.14)\n1/4 cup blackberries (36 g: $.42)\n2 large eggs (hard-boiled, 100 g: $.30)\n",
+      "missed_span": "plain greek yogurt",
+      "category": "milk"
+    },
+    {
+      "text": "1 lb regular ground chicken\n1 cup cooked brown rice, cooled\n1 cup uncooked oatmeal or 1 cup uncooked oatmeal, with flax seed and wheat bran combination\n1⁄4 cup barbecue sauce\n1⁄2 teaspoon sea salt\n1⁄2",
+      "missed_span": "wheat bran",
+      "category": "cereals_gluten"
+    },
+    {
+      "text": "4 cucumbers\n¼ cup pesto\n20 pieces mini mozzarella ball\n2 tomatoes, sliced\n",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    },
+    {
+      "text": "1 (10 ounce) can tomatoes and green chilies\n1 (10 ounce) can cream of chicken soup\n8 ounces processed cheese, cubed or shredded\n8 chicken breasts, cooked, cubed\n7 ounces vermicelli, cooked, drained\n",
+      "missed_span": "cream of chicken soup",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "1/3 cup agave (or honey if not vegan)\n1/2 cup crunchy peanut butter (natural)\n1/2 cup rolled oats\n1/2 cup almond meal (ground almonds)\n1/2 cup sliced almonds\n",
+      "missed_span": "almonds",
+      "category": "nuts"
+    },
+    {
+      "text": "1⁄2 ounce gelatin sheets\n2 lemons\n4 eggs, separated\n8 ounces caster sugar\n1⁄2 1/2 pint double cream or 1/2 pint non-fat non-dairy creamer\n",
+      "missed_span": "cream",
+      "category": "milk"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs steak (any cut you prefer)\n1⁄4 cup Bourbon\n1 teaspoon sugar\n2 tablespoons soya sauce\n2 tablespoons water\n1 clove garlic, crushed\n",
+      "missed_span": "soya sauce",
+      "category": "soybeans"
+    },
+    {
+      "text": "1 (2 lb) bag ore-ida frozen tater tots\n2 (10 3/4 ounce) cans reduced-fat cream of chicken soup\n1 (8 ounce) low-fat sour cream\n1 (16 ounce) package low-fat cheddar cheese, shredded\n1 (8 ounce) package ",
+      "missed_span": "reduced-fat cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 ¾ cups dry bulgur wheat\n1 avocado - peeled, pitted and diced\nsalt and pepper to taste\n½ pound bacon\n2 tablespoons lemon juice\n2 (5 ounce) cans tuna, drained\n",
+      "missed_span": "dry bulgur wheat",
+      "category": "cereals_gluten"
+    },
+    {
+      "text": "2 cups heavy cream\n14 ounces sweetened condensed milk\n3 tablespoons butter (melted)\n1/2 teaspoon vanilla\n1/2 cup brewed coffee (strongly)\n1/4 cup cacao nibs\n",
+      "missed_span": "milk",
+      "category": "milk"
+    },
+    {
+      "text": "2 1/2 cups 2% reduced-fat milk (or whole)\n3 tablespoons butter\n2 cups elbow macaroni\n2 cups shredded cheddar cheese\n1/2 teaspoon salt\nsalt\npepper\n",
+      "missed_span": "milk",
+      "category": "milk"
+    }
+  ]
+}

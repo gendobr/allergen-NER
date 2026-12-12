@@ -1,0 +1,416 @@
+{
+ "versions": {
+  "spacy": "3.8.18",
+  "spacy-transformers": "2.0.3",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "python": "3.13.18",
+  "gpu": "Tesla T4"
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "control_seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "main": [
+  "cnn_baseline",
+  "b2_frozen_noaug",
+  "b2_unfrozen_noaug",
+  "b2_frozen_aug_unweighted",
+  "b2_unfrozen_aug_unweighted",
+  "b2_frozen_aug_weighted",
+  "b2_unfrozen_aug_weighted"
+ ],
+ "quick_test": false,
+ "data_counts": {
+  "tasteset_train_3lab.spacy": [
+   711,
+   {
+    "ALLERGEN": 913,
+    "NEGATION": 14
+   }
+  ],
+  "tasteset_dev_3lab.spacy": [
+   149,
+   {
+    "NEGATION": 3,
+    "ALLERGEN": 201
+   }
+  ],
+  "tasteset_test_3lab.spacy": [
+   140,
+   {
+    "ALLERGEN": 157,
+    "NEGATION": 4
+   }
+  ],
+  "tasteset_train_augmented_3lab.spacy": [
+   2741,
+   {
+    "ALLERGEN": 5171,
+    "NEGATION": 74
+   }
+  ]
+ },
+ "checks": [
+  [
+   0,
+   "cnn_baseline",
+   "EVAL_DUMP cnn_baseline {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b1_unweighted",
+   "EVAL_DUMP b1_unweighted {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   0,
+   "b2_frozen_noaug",
+   "EVAL_DUMP b2_frozen_noaug {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b2_unfrozen_noaug",
+   "EVAL_DUMP b2_unfrozen_noaug {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b2_frozen_aug_unweighted",
+   "EVAL_DUMP b2_frozen_aug_unweighted {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b2_unfrozen_aug_unweighted",
+   "EVAL_DUMP b2_unfrozen_aug_unweighted {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b1_weighted",
+   "EVAL_DUMP b1_weighted {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   0,
+   "b2_frozen_aug_weighted",
+   "EVAL_DUMP b2_frozen_aug_weighted {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b2_unfrozen_aug_weighted",
+   "EVAL_DUMP b2_unfrozen_aug_weighted {\"dev_annex2\": \"ЗБІГ\", \"dev_all\": \"ЗБІГ\", \"test_annex2\": \"ЗБІГ\", \"test_all\": \"ЗБІГ\"}"
+  ],
+  [
+   0,
+   "b1_tagger_w1",
+   "EVAL_DUMP b1_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   0,
+   "b2_frozen_aug_tagger_w1",
+   "EVAL_DUMP b2_frozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   0,
+   "b2_unfrozen_aug_tagger_w1",
+   "EVAL_DUMP b2_unfrozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   0,
+   "b2_frozen_aug_weighted_inherit",
+   "EVAL_DUMP b2_frozen_aug_weighted_inherit {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   0,
+   "b2_unfrozen_noaug_weighted",
+   "EVAL_DUMP b2_unfrozen_noaug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "cnn_baseline",
+   "EVAL_DUMP cnn_baseline {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b1_unweighted",
+   "EVAL_DUMP b1_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_frozen_noaug",
+   "EVAL_DUMP b2_frozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_unfrozen_noaug",
+   "EVAL_DUMP b2_unfrozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_frozen_aug_unweighted",
+   "EVAL_DUMP b2_frozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_unfrozen_aug_unweighted",
+   "EVAL_DUMP b2_unfrozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b1_weighted",
+   "EVAL_DUMP b1_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_frozen_aug_weighted",
+   "EVAL_DUMP b2_frozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_unfrozen_aug_weighted",
+   "EVAL_DUMP b2_unfrozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "cnn_baseline",
+   "EVAL_DUMP cnn_baseline {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b1_unweighted",
+   "EVAL_DUMP b1_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_frozen_noaug",
+   "EVAL_DUMP b2_frozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_unfrozen_noaug",
+   "EVAL_DUMP b2_unfrozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_frozen_aug_unweighted",
+   "EVAL_DUMP b2_frozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_unfrozen_aug_unweighted",
+   "EVAL_DUMP b2_unfrozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b1_weighted",
+   "EVAL_DUMP b1_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_frozen_aug_weighted",
+   "EVAL_DUMP b2_frozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_unfrozen_aug_weighted",
+   "EVAL_DUMP b2_unfrozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "cnn_baseline",
+   "EVAL_DUMP cnn_baseline {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b1_unweighted",
+   "EVAL_DUMP b1_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_frozen_noaug",
+   "EVAL_DUMP b2_frozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_unfrozen_noaug",
+   "EVAL_DUMP b2_unfrozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_frozen_aug_unweighted",
+   "EVAL_DUMP b2_frozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_unfrozen_aug_unweighted",
+   "EVAL_DUMP b2_unfrozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b1_weighted",
+   "EVAL_DUMP b1_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_frozen_aug_weighted",
+   "EVAL_DUMP b2_frozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_unfrozen_aug_weighted",
+   "EVAL_DUMP b2_unfrozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "cnn_baseline",
+   "EVAL_DUMP cnn_baseline {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b1_unweighted",
+   "EVAL_DUMP b1_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_frozen_noaug",
+   "EVAL_DUMP b2_frozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_unfrozen_noaug",
+   "EVAL_DUMP b2_unfrozen_noaug {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_frozen_aug_unweighted",
+   "EVAL_DUMP b2_frozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_unfrozen_aug_unweighted",
+   "EVAL_DUMP b2_unfrozen_aug_unweighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b1_weighted",
+   "EVAL_DUMP b1_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_frozen_aug_weighted",
+   "EVAL_DUMP b2_frozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_unfrozen_aug_weighted",
+   "EVAL_DUMP b2_unfrozen_aug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b1_tagger_w1",
+   "EVAL_DUMP b1_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_frozen_aug_tagger_w1",
+   "EVAL_DUMP b2_frozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_unfrozen_aug_tagger_w1",
+   "EVAL_DUMP b2_unfrozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_frozen_aug_weighted_inherit",
+   "EVAL_DUMP b2_frozen_aug_weighted_inherit {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   1,
+   "b2_unfrozen_noaug_weighted",
+   "EVAL_DUMP b2_unfrozen_noaug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b1_tagger_w1",
+   "EVAL_DUMP b1_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_frozen_aug_tagger_w1",
+   "EVAL_DUMP b2_frozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_unfrozen_aug_tagger_w1",
+   "EVAL_DUMP b2_unfrozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_frozen_aug_weighted_inherit",
+   "EVAL_DUMP b2_frozen_aug_weighted_inherit {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   2,
+   "b2_unfrozen_noaug_weighted",
+   "EVAL_DUMP b2_unfrozen_noaug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b1_tagger_w1",
+   "EVAL_DUMP b1_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_frozen_aug_tagger_w1",
+   "EVAL_DUMP b2_frozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_unfrozen_aug_tagger_w1",
+   "EVAL_DUMP b2_unfrozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_frozen_aug_weighted_inherit",
+   "EVAL_DUMP b2_frozen_aug_weighted_inherit {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   3,
+   "b2_unfrozen_noaug_weighted",
+   "EVAL_DUMP b2_unfrozen_noaug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b1_tagger_w1",
+   "EVAL_DUMP b1_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_frozen_aug_tagger_w1",
+   "EVAL_DUMP b2_frozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_unfrozen_aug_tagger_w1",
+   "EVAL_DUMP b2_unfrozen_aug_tagger_w1 {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_frozen_aug_weighted_inherit",
+   "EVAL_DUMP b2_frozen_aug_weighted_inherit {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ],
+  [
+   4,
+   "b2_unfrozen_noaug_weighted",
+   "EVAL_DUMP b2_unfrozen_noaug_weighted {\"dev_annex2\": \"новий\", \"dev_all\": \"новий\", \"test_annex2\": \"новий\", \"test_all\": \"новий\"}"
+  ]
+ ]
+}

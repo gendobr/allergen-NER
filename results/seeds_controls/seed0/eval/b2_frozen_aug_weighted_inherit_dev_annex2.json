@@ -1,0 +1,184 @@
+{
+  "scope": "annex2",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 135,
+        "fp": 79,
+        "fn": 66
+      },
+      "overlap": {
+        "tp": 194,
+        "fp": 20,
+        "fn": 7
+      },
+      "exact_P": 0.6308411214953271,
+      "exact_R": 0.6716417910447762,
+      "exact_F1": 0.6506024096385542,
+      "overlap_P": 0.9065420560747663,
+      "overlap_R": 0.9651741293532339,
+      "overlap_F1": 0.9349397590361446,
+      "overlap_Fbeta": 0.9627791563275435
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 0,
+        "fp": 3,
+        "fn": 3
+      },
+      "overlap": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.6666666666666666,
+      "overlap_R": 0.6666666666666666,
+      "overlap_F1": 0.6666666666666666,
+      "overlap_Fbeta": 0.6666666666666666
+    }
+  },
+  "safety_score": 0.9540828989823777,
+  "weighted_recall": 0.9645073219161082,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 1,
+      "recall": 0.5
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 127,
+      "recall": 0.9548872180451128
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 9,
+      "recall": 1.0
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 12,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 2,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 pound turkey (ground lean)\n1/4 cup seasoned breadcrumbs\n1 egg\n2 cloves garlic (or 2 teaspoons of ready minced garlic)\n1/4 cup grated Parmesan\nsalt\npepper\n",
+      "missed_span": "Parmesan",
+      "category": "milk"
+    },
+    {
+      "text": "1 pastry dough (flaky, disk, see related recipe at left, at cool room temperature)\n8 bacon slices (chopped)\n1 1/2 cups gruyère cheese (shredded)\n4 eggs\n1 3/4 cups milk (or half-and-half)\n1/4 teaspoon ",
+      "missed_span": "half-and-half",
+      "category": "milk"
+    },
+    {
+      "text": "1 cup frozen spinach (thawed and drained well.)\n1 jar artichoke hearts\n4 ounces whipped cream cheese\n1 1/2 cups cheese\n2 slices pepper jack\n",
+      "missed_span": "pepper jack",
+      "category": "milk"
+    },
+    {
+      "text": "4 cucumbers\n¼ cup pesto\n20 pieces mini mozzarella ball\n2 tomatoes, sliced\n",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    },
+    {
+      "text": "1 large potato, per person\n1⁄4 cup chopped celery, per person (include leaves)\n1⁄4 cup chopped onion, per person\n1⁄4 - 1⁄2 1/4-1/2 cup half-and-half or 1/4-1/2 cup cream\nsalt and pepper, to taste\n",
+      "missed_span": "half-and-half",
+      "category": "milk"
+    }
+  ]
+}
