@@ -1,0 +1,184 @@
+{
+  "scope": "all",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 165,
+        "fp": 46,
+        "fn": 36
+      },
+      "overlap": {
+        "tp": 194,
+        "fp": 17,
+        "fn": 7
+      },
+      "exact_P": 0.7819905213270142,
+      "exact_R": 0.8208955223880597,
+      "exact_F1": 0.8009708737864076,
+      "overlap_P": 0.919431279620853,
+      "overlap_R": 0.9651741293532339,
+      "overlap_F1": 0.941747572815534,
+      "overlap_Fbeta": 0.9633307868601987
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 1,
+        "fp": 2,
+        "fn": 2
+      },
+      "overlap": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1
+      },
+      "exact_P": 0.3333333333333333,
+      "exact_R": 0.3333333333333333,
+      "exact_F1": 0.3333333333333333,
+      "overlap_P": 0.6666666666666666,
+      "overlap_R": 0.6666666666666666,
+      "overlap_F1": 0.6666666666666666,
+      "overlap_Fbeta": 0.6666666666666666
+    }
+  },
+  "safety_score": 0.955572102258625,
+  "weighted_recall": 0.9645073219161082,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 1,
+      "recall": 0.5
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 11,
+      "recall": 0.9166666666666666
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 128,
+      "recall": 0.9624060150375939
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 9,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 0,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 (2 1/8 ounce) box frozen miniature phyllo cups\n2⁄3 cup chopped mixed nuts (I picked through and left out the peanuts.)\n1 -2 teaspoon sugar\n1⁄4 cup honey\n1 teaspoon water\n",
+      "missed_span": "mixed nuts",
+      "category": "nuts"
+    },
+    {
+      "text": "1 pound turkey (ground lean)\n1/4 cup seasoned breadcrumbs\n1 egg\n2 cloves garlic (or 2 teaspoons of ready minced garlic)\n1/4 cup grated Parmesan\nsalt\npepper\n",
+      "missed_span": "Parmesan",
+      "category": "milk"
+    },
+    {
+      "text": "2 fluid ounces light rum\n1 fluid ounce dark rum\n1 fluid ounce orange liqueur\n1 fluid ounce sour mix\n1 fluid ounce cream of coconut\n2 dashes grenadine\ntop with pineapple juice\n",
+      "missed_span": "cream",
+      "category": "milk"
+    },
+    {
+      "text": "1 cup frozen spinach (thawed and drained well.)\n1 jar artichoke hearts\n4 ounces whipped cream cheese\n1 1/2 cups cheese\n2 slices pepper jack\n",
+      "missed_span": "pepper jack",
+      "category": "milk"
+    },
+    {
+      "text": "4 cucumbers\n¼ cup pesto\n20 pieces mini mozzarella ball\n2 tomatoes, sliced\n",
+      "missed_span": "mozzarella",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    }
+  ]
+}

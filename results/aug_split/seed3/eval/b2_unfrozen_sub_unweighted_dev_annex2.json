@@ -1,0 +1,199 @@
+{
+  "scope": "annex2",
+  "cost_fn": {
+    "ALLERGEN": 10.0,
+    "DISCLAIMER": 6.0,
+    "ADDITIVE": 3.0,
+    "NEGATION": 1.5
+  },
+  "cost_fp": {
+    "ALLERGEN": 1.0,
+    "DISCLAIMER": 1.0,
+    "ADDITIVE": 1.0,
+    "NEGATION": 1.0
+  },
+  "beta": 5.0,
+  "labels": {
+    "ALLERGEN": {
+      "exact": {
+        "tp": 168,
+        "fp": 33,
+        "fn": 33
+      },
+      "overlap": {
+        "tp": 191,
+        "fp": 10,
+        "fn": 10
+      },
+      "exact_P": 0.835820895522388,
+      "exact_R": 0.835820895522388,
+      "exact_F1": 0.835820895522388,
+      "overlap_P": 0.9502487562189055,
+      "overlap_R": 0.9502487562189055,
+      "overlap_F1": 0.9502487562189055,
+      "overlap_Fbeta": 0.9502487562189056
+    },
+    "ADDITIVE": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "DISCLAIMER": {
+      "exact": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "overlap": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "exact_P": 0.0,
+      "exact_R": 0.0,
+      "exact_F1": 0.0,
+      "overlap_P": 0.0,
+      "overlap_R": 0.0,
+      "overlap_F1": 0.0,
+      "overlap_Fbeta": 0.0
+    },
+    "NEGATION": {
+      "exact": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 2
+      },
+      "overlap": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 2
+      },
+      "exact_P": 0.5,
+      "exact_R": 0.3333333333333333,
+      "exact_F1": 0.4,
+      "overlap_P": 0.5,
+      "overlap_R": 0.3333333333333333,
+      "overlap_F1": 0.4,
+      "overlap_Fbeta": 0.3376623376623376
+    }
+  },
+  "safety_score": 0.9434102755026061,
+  "weighted_recall": 0.9488706875155125,
+  "allergen_category_recall": {
+    "crustaceans": {
+      "gold": 2,
+      "detected": 1,
+      "recall": 0.5
+    },
+    "cereals_gluten": {
+      "gold": 9,
+      "detected": 8,
+      "recall": 0.8888888888888888
+    },
+    "nuts": {
+      "gold": 12,
+      "detected": 11,
+      "recall": 0.9166666666666666
+    },
+    "milk": {
+      "gold": 133,
+      "detected": 126,
+      "recall": 0.9473684210526315
+    },
+    "peanuts": {
+      "gold": 2,
+      "detected": 2,
+      "recall": 1.0
+    },
+    "mustard": {
+      "gold": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "fish": {
+      "gold": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    "soybeans": {
+      "gold": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "eggs": {
+      "gold": 30,
+      "detected": 30,
+      "recall": 1.0
+    }
+  },
+  "negation_leaks": {
+    "count": 1,
+    "total_gold_negations": 3
+  },
+  "missed_allergen_samples": [
+    {
+      "text": "1 pound turkey (ground lean)\n1/4 cup seasoned breadcrumbs\n1 egg\n2 cloves garlic (or 2 teaspoons of ready minced garlic)\n1/4 cup grated Parmesan\nsalt\npepper\n",
+      "missed_span": "Parmesan",
+      "category": "milk"
+    },
+    {
+      "text": "2 cups mixed salad greens\n1⁄4 cup crumbled feta cheese\n2 tablespoons candied or toasted walnuts\n4 strawberries, sliced\n1⁄4 cup blueberries\nraspberry vinaigrette dressing\n",
+      "missed_span": "feta cheese",
+      "category": "milk"
+    },
+    {
+      "text": "2 fluid ounces light rum\n1 fluid ounce dark rum\n1 fluid ounce orange liqueur\n1 fluid ounce sour mix\n1 fluid ounce cream of coconut\n2 dashes grenadine\ntop with pineapple juice\n",
+      "missed_span": "cream",
+      "category": "milk"
+    },
+    {
+      "text": "1/2 cup plain greek yogurt (113 g: $.87)\n1 teaspoon maple syrup (purple, 7 g: $.14)\n1/4 cup blackberries (36 g: $.42)\n2 large eggs (hard-boiled, 100 g: $.30)\n",
+      "missed_span": "plain greek yogurt",
+      "category": "milk"
+    },
+    {
+      "text": "2 acorn squash\nboiling water\n2 apples, peeled, cored and chopped into 1/4 inch pieces\n1⁄2 cup dried cranberries\n1 teaspoon cinnamon\n2 tablespoons grapeseed oil (though if you can do dairy, butter work",
+      "missed_span": "butter",
+      "category": "milk"
+    },
+    {
+      "text": "1 1⁄2 lbs catfish or 1 1/2 lbs red snapper fillets, cut up into about 4 inch pieces\n1⁄3 cup white sugar\n1⁄4 cup fish sauce (preferably Three Crabs Brand)\n4 shallots, thinly sliced\n1 tablespoon chopped",
+      "missed_span": "Crabs",
+      "category": "crustaceans"
+    },
+    {
+      "text": "2 cups fresh basil leaves (packed)\n2 cloves garlic\n1/4 cup pine nuts\n2/3 cup extra virgin olive oil (divided)\nkosher salt\nground black pepper\n1/2 cup grated Parmesan cheese (freshly)\n",
+      "missed_span": "pine nuts",
+      "category": "nuts"
+    },
+    {
+      "text": "2 eggs\n3 leaves spinach (I used frozen spinach: 2 small balls)\n1/2 cup cheese (I used Gruyére)\nHerbs de Provence\nsalt\n",
+      "missed_span": "Gruyére",
+      "category": "milk"
+    },
+    {
+      "text": "1 ¾ cups dry bulgur wheat\n1 avocado - peeled, pitted and diced\nsalt and pepper to taste\n½ pound bacon\n2 tablespoons lemon juice\n2 (5 ounce) cans tuna, drained\n",
+      "missed_span": "dry bulgur wheat",
+      "category": "cereals_gluten"
+    },
+    {
+      "text": "2 1/2 cups 2% reduced-fat milk (or whole)\n3 tablespoons butter\n2 cups elbow macaroni\n2 cups shredded cheddar cheese\n1/2 teaspoon salt\nsalt\npepper\n",
+      "missed_span": "milk",
+      "category": "milk"
+    }
+  ]
+}
