@@ -2,7 +2,7 @@ import sys, json, os
 import numpy as np
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from normalization import normalize_allergen
-D = sys.argv[1]
+D = sys.argv[1].split(',')   # one or more result folders, comma-separated
 CFN = {"ALLERGEN": 10.0, "DISCLAIMER": 6.0, "ADDITIVE": 3.0, "NEGATION": 1.5}
 cache = {}
 def cat(t):
@@ -25,7 +25,7 @@ def rec(gold, pred):
 def load(v, split):
     C=[];P=None
     for s in range(5):
-        f=f'{D}/seed{s}/pred/{v}_{split}.jsonl'
+        f=next(f for f in (f'{d}/seed{s}/pred/{v}_{split}.jsonl' for d in D) if os.path.exists(f))
         rows=[json.loads(x) for x in open(f)]
         cp=np.array([rec(r['gold'],r['pred']) for r in rows])
         C.append(cp[:,0]); P=cp[:,1]
