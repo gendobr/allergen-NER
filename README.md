@@ -2,6 +2,8 @@
 
 Code for the article "Allergen recognition in ingredient lists: a comparison of augmented transformer variants on TASTEset". The folder layout matches the working repository, so the scripts import each other without changes. Run them from this folder.
 
+The technical report, [technical_report.md](technical_report.md), gives the details that the article leaves out: how the reference annotation was built, how often each step of the normaliser applies, the training settings and additional results.
+
 ## Data
 
 - `data/TASTEset.csv`: the 1000 recipes of TASTEset-2.0 (github.com/taisti/TASTEset-2.0), unchanged, MIT license (Copyright (c) 2022 taisti), see `data/LICENSE-TASTEset`. The annotation files derived from it in `data/TASTEset/` and `gold_annotation/` keep this notice. When you use TASTEset, cite: Wróblewska A., Kaliska A., Pawłowski M., Wiśniewski D., Sosnowski W., Ławrynowicz A. TASTEset – Recipe Dataset and Food Entities Recognition Benchmark. arXiv, 2022. https://doi.org/10.48550/arXiv.2204.07775
